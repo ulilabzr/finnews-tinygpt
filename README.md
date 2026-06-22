@@ -15,7 +15,7 @@ Repository ini berisi eksperimen pembuatan model **TinyGPT** (Decoder-only Trans
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Eksperimen 1** | Character-Level | 78 | 1500 | ~1.00 | Ejaan berantakan (model kesulitan merakit huruf menjadi kata utuh). |
 | **Eksperimen 2** | Word-Level | 1097 | 1500 | ~0.16 | Sangat koheren karena model cenderung menghafal urutan kata (*overfitting*). |
-| **Eksperimen 3** | SentencePiece BPE | 400 | 2500 | ~0.47 | Cukup koheren dengan kombinasi subword, menawarkan keseimbangan generalisasi yang baik. |
+| **Eksperimen 3** | SentencePiece BPE | 400 | 2500 | ~0.39 | Cukup koheren dengan kombinasi subword, menawarkan keseimbangan generalisasi yang baik. |
 
 ---
 *Dibuat untuk tugas mata kuliah PDM (Pemrosesan Data Massal/Natural Language Processing).*
